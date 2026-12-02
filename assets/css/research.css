@@ -592,8 +592,9 @@
 
 #research .jevidence-decision {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
+    gap: 8px 12px;
     margin-bottom: 22px;
     color: var(--research-muted);
     font-size: 12px;
@@ -607,6 +608,10 @@
     color: var(--research-ink);
     font-size: 18px;
     line-height: 1.5;
+}
+
+#research .jevidence-confidence {
+    white-space: nowrap;
 }
 
 #research .jevidence-evidence {
