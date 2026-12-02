@@ -485,7 +485,7 @@
     max-width: 60ch;
 }
 
-/* The words marked here are editorial emphasis, not model input formatting. */
+/* Jevidence examples and ranked retrieval disclosures. */
 #research .jevidence-stage {
     padding: clamp(20px, 3vw, 36px);
     border: 1px solid var(--research-line);
@@ -498,12 +498,23 @@
     align-items: center;
     justify-content: center;
     gap: 20px;
-    max-width: 630px;
+    width: fit-content;
+    max-width: 100%;
     margin: 0 auto;
     padding: 18px 24px;
     border: 1px solid #d4d9cf;
     border-radius: 4px;
     background: #fff;
+    color: var(--research-ink);
+    text-decoration: none;
+}
+
+#research .jevidence-input:hover {
+    border-color: var(--research-accent);
+}
+
+#research .jevidence-input:hover .jevidence-report-title {
+    color: var(--research-accent);
 }
 
 #research .jevidence-document {
@@ -520,7 +531,7 @@
 #research .jevidence-label {
     margin: 0;
     color: var(--research-muted);
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 650;
     letter-spacing: 0.08em;
     line-height: 1.5;
@@ -528,18 +539,20 @@
 }
 
 #research .jevidence-report-title {
-    margin: 5px 0;
+    margin: 0;
     color: var(--research-ink);
     font-size: 16px;
     font-weight: 600;
     line-height: 1.4;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
 }
 
-#research .jevidence-report-meta,
 #research .jevidence-rank {
     margin: 0;
     color: var(--research-muted);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.5;
 }
 
@@ -547,13 +560,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 9px;
     padding: 16px 0;
     color: var(--research-muted);
-    font-size: 12px;
-}
-
-#research .jevidence-flow span {
     font-size: 22px;
     line-height: 1;
 }
@@ -581,18 +589,6 @@
     letter-spacing: -0.02em;
     line-height: 1.45;
 }
-
-#research .jevidence-figure mark {
-    padding: 0 3px 1px;
-    border-radius: 2px;
-    color: inherit;
-    font-weight: 650;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
-}
-
-#research .jevidence-nuclear { background: #dce9f3; }
-#research .jevidence-biological { background: #f4e6b8; }
 
 #research .jevidence-decision {
     display: flex;
@@ -630,16 +626,59 @@
     line-height: 1.55;
 }
 
-#research .jevidence-takeaway {
-    margin: 22px 0 0;
-    color: var(--research-muted);
-    font-size: 13px;
-    line-height: 1.5;
-    text-align: center;
+#research .jevidence-retrieval summary {
+    display: list-item;
+    min-height: 32px;
+    color: var(--research-ink);
+    font-size: 14px;
+    cursor: pointer;
 }
 
-#research .jevidence-figure figcaption {
-    margin-top: 14px;
+#research .jevidence-retrieval summary > span:first-child {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-weight: 600;
+}
+
+#research .jevidence-retrieval summary:hover {
+    color: var(--research-accent);
+}
+
+#research .jevidence-retrieval-hint {
+    display: inline-block;
+    margin-left: 12px;
+    color: var(--research-muted);
+    font-size: 12px;
+}
+
+#research .jevidence-retrieval[open] + .jevidence-preview {
+    display: none;
+}
+
+#research .jevidence-units {
+    margin: 12px 0 0;
+    padding-left: 24px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#research .jevidence-units li {
+    margin: 0;
+    padding: 16px 0 16px 6px;
+    border-top: 1px solid var(--research-line);
+}
+
+#research .jevidence-units li:first-child {
+    padding-top: 0;
+    border: 0;
+}
+
+#research .jevidence-units p {
+    margin: 0;
+}
+
+#research .jevidence-units p + p {
+    margin-top: 8px;
 }
 
 @media (max-width: 680px) {

@@ -3,7 +3,7 @@
   "source_section": "Key Judgments",
   "source_date": "October 2002",
   "source_url": "https://irp.fas.org/cia/product/iraq-wmd.html",
-  "presentation_note": "Word highlighting is editorial only and was not supplied to the model. The biological passage is excerpted at the semicolon; the nuclear passage omits its leading list marker. These answers concern the historical estimate, not actual Iraqi capabilities. These examples illustrate retrieval and are not causal attributions.",
+  "presentation_note": "No word highlighting. The collapsed biological passage is excerpted at the semicolon; the nuclear passage omits its leading list marker. Expanding Jevidence displays all three top-ranked units in their recorded order, with slash-separated lines rendered as paragraphs and leading list markers omitted. These answers concern the historical estimate, not actual Iraqi capabilities. These examples illustrate retrieval and are not causal attributions.",
   "examples": [
     {
       "result_file": "iraq_nuclear_full_results.txt",
@@ -16,7 +16,27 @@
       "decision_probability": 0.9984,
       "retrieved_unit": "u08",
       "rank": 1,
-      "verbatim_unit": "- Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them."
+      "verbatim_unit": "- Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them.",
+      "top_three": [
+        {
+          "rank": 1,
+          "unit_id": "u08",
+          "score": 4.51,
+          "verbatim_unit": "- Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them."
+        },
+        {
+          "rank": 2,
+          "unit_id": "u62",
+          "score": 0.77,
+          "verbatim_unit": "- Iraq does not yet have a nuclear weapon or sufficient material to make one but is likely to have a weapon by 2007 to 2009. (See INR alternative view, page 84). / Low Confidence: / - When Saddam would use weapons of mass destruction."
+        },
+        {
+          "rank": 3,
+          "unit_id": "u31",
+          "score": 0.48,
+          "verbatim_unit": "- Iraq is deploying its new al-Samoud and Ababil-100 SRBMs, which are capable of flying beyond the UN-authorized 150-km range limit; Iraq has tested an al-Samoud variant beyond 150 km?perhaps as far as 300 km."
+        }
+      ]
     },
     {
       "result_file": "iraq_estimate_full_results.txt",
@@ -29,7 +49,34 @@
       "decision_probability": 0.9974,
       "retrieved_unit": "u01",
       "rank": 1,
-      "verbatim_unit": "Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade."
+      "verbatim_unit": "Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade.",
+      "top_three": [
+        {
+          "rank": 1,
+          "unit_id": "u01",
+          "score": 2.79,
+          "verbatim_unit": "Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade."
+        },
+        {
+          "rank": 2,
+          "unit_id": "u00",
+          "score": 1.12,
+          "verbatim_unit": "Key Judgments / Iraq's Continuing Programs for Weapons of Mass Destruction / We judge that Iraq has continued its weapons of mass destruction (WMD) programs in defiance of UN resolutions and restrictions."
+        },
+        {
+          "rank": 3,
+          "unit_id": "u24",
+          "score": 0.94,
+          "verbatim_unit": "- We judge Iraq has some lethal and incapacitating BW agents and is capable of quickly producing and weaponizing a variety of such agents, including anthrax, for delivery by bombs, missiles, aerial sprayers, and covert operatives."
+        }
+      ]
     }
-  ]
+  ],
+  "full_document": {
+    "path": "Research/iraq-intelligence-estimate-2002.pdf",
+    "source_url": "https://jewishvirtuallibrary.org/jsource/images/Iraq/IraqWMDs.pdf",
+    "pages": 96,
+    "release_date": "2014-12-09",
+    "sha256": "88231f83a3f42ec5c6e0d72d1b5ff482f65d62ae13f44f8f3a10e9878b3e0da8"
+  }
 }

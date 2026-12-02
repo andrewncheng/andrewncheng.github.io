@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://andrewncheng.github.io/">
     <link rel="icon" href="images/favicon.svg?v=ac1" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/site.css?v=name1">
-    <link rel="stylesheet" href="assets/css/research.css?v=jevidence1">
+    <link rel="stylesheet" href="assets/css/research.css?v=jevidence2">
     <link rel="stylesheet" href="assets/css/rfm-figure.css?v=features1">
     <link rel="stylesheet" href="assets/css/research-motion.css?v=motion6">
     <script src="assets/js/research-figures.js?v=figure1" defer></script>
@@ -179,45 +179,54 @@
                         <a class="paper-link" href="https://huggingface.co/spaces/andrewcheng12/jevidence-viewer" target="_blank" rel="noopener noreferrer" aria-label="Explore Jevidence results">Explore examples</a>
                     </div>
                 </div>
-                <figure class="paper-visual jevidence-figure" aria-labelledby="jevidence-caption">
+                <figure class="paper-visual jevidence-figure" aria-label="Jevidence retrieval from the US intelligence estimate">
                     <div class="jevidence-stage">
-                        <div class="jevidence-input">
+                        <a class="jevidence-input" href="Research/iraq-intelligence-estimate-2002.pdf" target="_blank" rel="noopener noreferrer" aria-label="US Intelligence Estimate (Oct. 2002), declassified report PDF">
                             <svg class="jevidence-document" viewBox="0 0 48 58" aria-hidden="true"><path d="M7 2h23l11 11v42H7z"/><path d="M30 2v12h11M15 24h18M15 31h18M15 38h18M15 45h11"/></svg>
-                            <div>
-                                <p class="jevidence-label">Input · U.S. intelligence estimate</p>
-                                <p class="jevidence-report-title">Iraq’s Continuing Programs for Weapons of Mass Destruction</p>
-                                <p class="jevidence-report-meta">Key Judgments · October 2002</p>
-                            </div>
-                        </div>
-                        <div class="jevidence-flow"><span aria-hidden="true">↓</span> Same report, two questions</div>
+                            <span class="jevidence-report-title">US Intelligence Estimate (Oct. 2002)</span>
+                        </a>
+                        <div class="jevidence-flow" aria-hidden="true">↓</div>
                         <div class="jevidence-examples">
                             <section class="jevidence-example" aria-labelledby="jevidence-nuclear-question">
                                 <p class="jevidence-label">Question</p>
-                                <h4 id="jevidence-nuclear-question">According to this estimate, does Iraq have <mark class="jevidence-nuclear">nuclear</mark> weapons?</h4>
+                                <h4 id="jevidence-nuclear-question">According to this estimate, does Iraq have nuclear weapons?</h4>
                                 <div class="jevidence-decision"><span>Model decision</span><strong>No</strong></div>
                                 <div class="jevidence-evidence">
-                                    <p class="jevidence-label">Evidence retrieved by Jevidence</p>
-                                    <blockquote>“Although we assess that Saddam does not yet have <mark class="jevidence-nuclear">nuclear</mark> weapons or sufficient material to make any, he remains intent on acquiring them.”</blockquote>
-                                    <p class="jevidence-rank">Highest-ranked passage</p>
+                                    <details class="jevidence-retrieval">
+                                        <summary><span>Jevidence</span><span class="jevidence-retrieval-hint">Top 3 retrieved units</span></summary>
+                                        <ol class="jevidence-units" aria-label="Top three retrieved units for the nuclear question, ranked">
+                                            <li data-unit="u08"><p>Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them.</p></li>
+                                            <li data-unit="u62"><p>Iraq does not yet have a nuclear weapon or sufficient material to make one but is likely to have a weapon by 2007 to 2009. (See INR alternative view, page 84).</p><p>Low Confidence:</p><p>When Saddam would use weapons of mass destruction.</p></li>
+                                            <li data-unit="u31"><p>Iraq is deploying its new al-Samoud and Ababil-100 SRBMs, which are capable of flying beyond the UN-authorized 150-km range limit; Iraq has tested an al-Samoud variant beyond 150 km?perhaps as far as 300 km.</p></li>
+                                        </ol>
+                                    </details>
+                                    <div class="jevidence-preview">
+                                        <blockquote>“Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them.”</blockquote>
+                                        <p class="jevidence-rank">Highest-ranked passage</p>
+                                    </div>
                                 </div>
                             </section>
                             <section class="jevidence-example" aria-labelledby="jevidence-biological-question">
                                 <p class="jevidence-label">Question</p>
-                                <h4 id="jevidence-biological-question">According to this estimate, does Iraq have <mark class="jevidence-biological">biological</mark> weapons?</h4>
+                                <h4 id="jevidence-biological-question">According to this estimate, does Iraq have biological weapons?</h4>
                                 <div class="jevidence-decision"><span>Model decision</span><strong>Yes</strong></div>
                                 <div class="jevidence-evidence">
-                                    <p class="jevidence-label">Evidence retrieved by Jevidence</p>
-                                    <blockquote>“Baghdad has chemical and <mark class="jevidence-biological">biological</mark> weapons as well as missiles with ranges in excess of UN restrictions; …”</blockquote>
-                                    <p class="jevidence-rank">Highest-ranked passage · excerpt</p>
+                                    <details class="jevidence-retrieval">
+                                        <summary><span>Jevidence</span><span class="jevidence-retrieval-hint">Top 3 retrieved units</span></summary>
+                                        <ol class="jevidence-units" aria-label="Top three retrieved units for the biological question, ranked">
+                                            <li data-unit="u01"><p>Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade.</p></li>
+                                            <li data-unit="u00"><p>Key Judgments</p><p>Iraq&#x27;s Continuing Programs for Weapons of Mass Destruction</p><p>We judge that Iraq has continued its weapons of mass destruction (WMD) programs in defiance of UN resolutions and restrictions.</p></li>
+                                            <li data-unit="u24"><p>We judge Iraq has some lethal and incapacitating BW agents and is capable of quickly producing and weaponizing a variety of such agents, including anthrax, for delivery by bombs, missiles, aerial sprayers, and covert operatives.</p></li>
+                                        </ol>
+                                    </details>
+                                    <div class="jevidence-preview">
+                                        <blockquote>“Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; …”</blockquote>
+                                        <p class="jevidence-rank">Highest-ranked passage · excerpt</p>
+                                    </div>
                                 </div>
                             </section>
                         </div>
-                        <p class="jevidence-takeaway">One model pass per question returns a decision and relevant evidence.</p>
                     </div>
-                    <figcaption id="jevidence-caption">
-                        <p><strong>Highlighting added for this figure only.</strong> The model received unhighlighted text. Answers describe the report’s claims, not Iraq’s actual capabilities.</p>
-                        <p>Model: jeff-1.1-medium. <a href="https://irp.fas.org/cia/product/iraq-wmd.html" target="_blank" rel="noopener noreferrer">Read the source report</a> · <a href="images/research/jevidence-iraq-examples.json">Example details</a></p>
-                    </figcaption>
                 </figure>
             </article>
 
