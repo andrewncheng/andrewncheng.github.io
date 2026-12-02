@@ -485,6 +485,172 @@
     max-width: 60ch;
 }
 
+/* The words marked here are editorial emphasis, not model input formatting. */
+#research .jevidence-stage {
+    padding: clamp(20px, 3vw, 36px);
+    border: 1px solid var(--research-line);
+    border-radius: 6px;
+    background: #f2f3ee;
+}
+
+#research .jevidence-input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 630px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    border: 1px solid #d4d9cf;
+    border-radius: 4px;
+    background: #fff;
+}
+
+#research .jevidence-document {
+    width: 44px;
+    height: 54px;
+    flex-shrink: 0;
+    fill: #f3f4ef;
+    stroke: #7c897b;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#research .jevidence-label {
+    margin: 0;
+    color: var(--research-muted);
+    font-size: 10px;
+    font-weight: 650;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+#research .jevidence-report-title {
+    margin: 5px 0;
+    color: var(--research-ink);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+#research .jevidence-report-meta,
+#research .jevidence-rank {
+    margin: 0;
+    color: var(--research-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+#research .jevidence-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 16px 0;
+    color: var(--research-muted);
+    font-size: 12px;
+}
+
+#research .jevidence-flow span {
+    font-size: 22px;
+    line-height: 1;
+}
+
+#research .jevidence-examples {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+#research .jevidence-example {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border: 1px solid #d4d9cf;
+    border-radius: 4px;
+    background: #fff;
+}
+
+#research .jevidence-example h4 {
+    margin: 8px 0 20px;
+    color: var(--research-ink);
+    font-size: clamp(18px, 2vw, 21px);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.45;
+}
+
+#research .jevidence-figure mark {
+    padding: 0 3px 1px;
+    border-radius: 2px;
+    color: inherit;
+    font-weight: 650;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+
+#research .jevidence-nuclear { background: #dce9f3; }
+#research .jevidence-biological { background: #f4e6b8; }
+
+#research .jevidence-decision {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    color: var(--research-muted);
+    font-size: 12px;
+}
+
+#research .jevidence-decision strong {
+    padding: 3px 14px;
+    border: 1px solid #cbd2c6;
+    border-radius: 4px;
+    background: #f4f6f0;
+    color: var(--research-ink);
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+#research .jevidence-evidence {
+    flex: 1;
+    padding-top: 18px;
+    border-top: 1px solid var(--research-line);
+}
+
+#research .jevidence-evidence blockquote {
+    margin: 10px 0 14px;
+    padding: 0;
+    border: 0;
+    color: var(--research-ink);
+    font-family: var(--site-serif, Georgia, serif);
+    font-size: 20px;
+    font-style: normal;
+    line-height: 1.55;
+}
+
+#research .jevidence-takeaway {
+    margin: 22px 0 0;
+    color: var(--research-muted);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+#research .jevidence-figure figcaption {
+    margin-top: 14px;
+}
+
+@media (max-width: 680px) {
+    #research .jevidence-examples { grid-template-columns: minmax(0, 1fr); }
+    #research .jevidence-input { padding: 16px; gap: 14px; }
+    #research .jevidence-document { width: 32px; height: 42px; }
+    #research .jevidence-example { padding: 20px; }
+    #research .jevidence-report-title { font-size: 14px; }
+    #research .jevidence-evidence blockquote { font-size: 18px; }
+}
+
 #research .architecture-scroll {
     overflow-x: auto;
     scrollbar-width: thin;

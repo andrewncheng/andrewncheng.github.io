@@ -1,0 +1,35 @@
+{
+  "source_title": "Iraq's Continuing Programs for Weapons of Mass Destruction",
+  "source_section": "Key Judgments",
+  "source_date": "October 2002",
+  "source_url": "https://irp.fas.org/cia/product/iraq-wmd.html",
+  "presentation_note": "Word highlighting is editorial only and was not supplied to the model. The biological passage is excerpted at the semicolon; the nuclear passage omits its leading list marker. These answers concern the historical estimate, not actual Iraqi capabilities. These examples illustrate retrieval and are not causal attributions.",
+  "examples": [
+    {
+      "result_file": "iraq_nuclear_full_results.txt",
+      "sha256": "344db88699927ff410108408ee274ff807bb73b4d425e627fd010e1cd11b6f4b",
+      "context": "kj_full (64 units)",
+      "question_id": "kj_full__N1",
+      "question": "According to this estimate, does Iraq have nuclear weapons?",
+      "model": "jeff-1.1-medium",
+      "decision": "No",
+      "decision_probability": 0.9984,
+      "retrieved_unit": "u08",
+      "rank": 1,
+      "verbatim_unit": "- Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them."
+    },
+    {
+      "result_file": "iraq_estimate_full_results.txt",
+      "sha256": "12fcadd97ea70402eadc4e6ed77edf5454441b429fc4d896820a8c1bda3260af",
+      "context": "kj_full (64 units)",
+      "question_id": "kj_full__Q1",
+      "question": "According to this estimate, does Iraq have biological weapons?",
+      "model": "jeff-1.1-medium",
+      "decision": "Yes",
+      "decision_probability": 0.9974,
+      "retrieved_unit": "u01",
+      "rank": 1,
+      "verbatim_unit": "Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade."
+    }
+  ]
+}
