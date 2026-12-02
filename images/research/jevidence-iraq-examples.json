@@ -22,19 +22,26 @@
           "rank": 1,
           "unit_id": "u08",
           "score": 4.51,
-          "verbatim_unit": "- Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them."
+          "verbatim_unit": "- Although we assess that Saddam does not yet have nuclear weapons or sufficient material to make any, he remains intent on acquiring them.",
+          "report_page": 5,
+          "pdf_page": 9
         },
         {
           "rank": 2,
           "unit_id": "u62",
           "score": 0.77,
-          "verbatim_unit": "- Iraq does not yet have a nuclear weapon or sufficient material to make one but is likely to have a weapon by 2007 to 2009. (See INR alternative view, page 84). / Low Confidence: / - When Saddam would use weapons of mass destruction."
+          "verbatim_unit": "- Iraq does not yet have a nuclear weapon or sufficient material to make one but is likely to have a weapon by 2007 to 2009. (See INR alternative view, page 84). / Low Confidence: / - When Saddam would use weapons of mass destruction.",
+          "report_page": 9,
+          "pdf_page": 13
         },
         {
           "rank": 3,
           "unit_id": "u31",
           "score": 0.48,
-          "verbatim_unit": "- Iraq is deploying its new al-Samoud and Ababil-100 SRBMs, which are capable of flying beyond the UN-authorized 150-km range limit; Iraq has tested an al-Samoud variant beyond 150 km?perhaps as far as 300 km."
+          "verbatim_unit": "- Iraq is deploying its new al-Samoud and Ababil-100 SRBMs, which are capable of flying beyond the UN-authorized 150-km range limit; Iraq has tested an al-Samoud variant beyond 150 km?perhaps as far as 300 km.",
+          "report_page": 7,
+          "pdf_page": 11,
+          "display_correction": "The result export has km?perhaps; the PDF scan has km\u2014perhaps. The website uses the source punctuation; verbatim_unit retains the exported text."
         }
       ]
     },
@@ -55,19 +62,25 @@
           "rank": 1,
           "unit_id": "u01",
           "score": 2.79,
-          "verbatim_unit": "Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade."
+          "verbatim_unit": "Baghdad has chemical and biological weapons as well as missiles with ranges in excess of UN restrictions; if left unchecked, it probably will have a nuclear weapon during this decade.",
+          "report_page": 5,
+          "pdf_page": 9
         },
         {
           "rank": 2,
           "unit_id": "u00",
           "score": 1.12,
-          "verbatim_unit": "Key Judgments / Iraq's Continuing Programs for Weapons of Mass Destruction / We judge that Iraq has continued its weapons of mass destruction (WMD) programs in defiance of UN resolutions and restrictions."
+          "verbatim_unit": "Key Judgments / Iraq's Continuing Programs for Weapons of Mass Destruction / We judge that Iraq has continued its weapons of mass destruction (WMD) programs in defiance of UN resolutions and restrictions.",
+          "report_page": 5,
+          "pdf_page": 9
         },
         {
           "rank": 3,
           "unit_id": "u24",
           "score": 0.94,
-          "verbatim_unit": "- We judge Iraq has some lethal and incapacitating BW agents and is capable of quickly producing and weaponizing a variety of such agents, including anthrax, for delivery by bombs, missiles, aerial sprayers, and covert operatives."
+          "verbatim_unit": "- We judge Iraq has some lethal and incapacitating BW agents and is capable of quickly producing and weaponizing a variety of such agents, including anthrax, for delivery by bombs, missiles, aerial sprayers, and covert operatives.",
+          "report_page": 6,
+          "pdf_page": 10
         }
       ]
     }
@@ -78,5 +91,6 @@
     "pages": 96,
     "release_date": "2014-12-09",
     "sha256": "88231f83a3f42ec5c6e0d72d1b5ff482f65d62ae13f44f8f3a10e9878b3e0da8"
-  }
+  },
+  "source_verification": "All six top-three units checked against both extracted PDF text and rendered scans on PDF pages 9, 10, 11 and 13 (printed pages 5, 6, 7 and 9), 2026-12-01. Unit u62 includes the adjacent Low Confidence heading and next bullet because the recorded context unit crosses that boundary. This verifies source presence, not the quality of retrieval or historical correctness of the estimate."
 }

@@ -224,3 +224,9 @@ Original SVGs and source hashes/crop coordinates are recorded in images/research
 
 ### Title-only revision — 2026-12-01
 - User requested the exact visible title US Intelligence Estimate (2008) and confirmed publication at https://andrewncheng.github.io/. Updated the visible and accessible link labels. Informed the user that the linked source itself is dated October 2002; retained the original PDF and its correct provenance metadata. Verified both label replacements and preserved CRLF.
+
+### Description and report verification — 2026-12-01
+- Replaced the Jevidence description with the exact paragraph supplied by the user. No other paper descriptions changed.
+- Independently checked all six retrieved units against the hosted PDF, reading extracted text and rendered page scans: nuclear u08 → printed p. 5 / PDF p. 9; u62 → printed p. 9 / PDF p. 13; u31 → printed p. 7 / PDF p. 11. Biological u01/u00 → printed p. 5 / PDF p. 9; u24 → printed p. 6 / PDF p. 10. Recorded page references in the provenance JSON.
+- All six passages are present. The u62 context unit spans the Moderate Confidence bullet, following Low Confidence heading, and next bullet; those are adjacent in the report. The u31 export has an encoding error, km?perhaps, where the scan reads km—perhaps. Corrected displayed punctuation only; preserved verbatim export and documented the correction. Rankings remain those from the user-supplied results; this source check is not a new inference run.
+- Verified exact description text, bounded edits, CRLF preservation, and diff whitespace. Report remains the October 2002 estimate; the user-requested 2008 display label was not silently changed.
