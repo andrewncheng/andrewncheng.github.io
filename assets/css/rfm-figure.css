@@ -57,15 +57,15 @@
 }
 
 #research .rfm-checkpoints button:hover {
-    border-color: #d9ddd5;
-    background: #eef0e9;
+    border-color: var(--site-hover-line);
+    background: var(--site-hover);
     color: var(--research-ink);
 }
 
 #research .rfm-checkpoints button[aria-pressed="true"] {
-    border-color: #c5cec2;
-    background: #e7ece3;
-    color: #284736;
+    border-color: var(--site-selected-line);
+    background: var(--site-selected);
+    color: var(--site-selected-ink);
     font-weight: 650;
 }
 

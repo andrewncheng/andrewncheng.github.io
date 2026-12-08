@@ -2,6 +2,8 @@
 (function (root) {
     'use strict';
 
+    const themeColor = value => root && root.SiteTheme ? root.SiteTheme.color(value) : value;
+
     const WIDTH = 240;
     const HEIGHT = 130;
     const DURATION = 12;
@@ -51,7 +53,7 @@
         context.beginPath();
         context.moveTo(x1, y1);
         context.lineTo(x2, y2);
-        context.strokeStyle = color;
+        context.strokeStyle = themeColor(color);
         context.lineWidth = width;
         context.stroke();
     }
@@ -60,11 +62,11 @@
         context.beginPath();
         context.arc(x, y, radius, 0, Math.PI * 2);
         if (fill) {
-            context.fillStyle = fill;
+            context.fillStyle = themeColor(fill);
             context.fill();
         }
         if (stroke) {
-            context.strokeStyle = stroke;
+            context.strokeStyle = themeColor(stroke);
             context.lineWidth = 1;
             context.stroke();
         }
@@ -73,16 +75,16 @@
     function plane(context, geometry, activation) {
         context.save();
         context.transform(1, 8 / 26, 0, 1, geometry.x, geometry.y);
-        context.fillStyle = geometry.fill;
+        context.fillStyle = themeColor(geometry.fill);
         context.fillRect(0, 0, 26, 44);
 
         geometry.cells.forEach(([column, row]) => {
             const x = column * 26 / 3;
             const y = row * 11;
-            context.fillStyle = COLORS.cell;
+            context.fillStyle = themeColor(COLORS.cell);
             context.fillRect(x, y, 26 / 3, 11);
             context.globalAlpha = activation * 0.65;
-            context.fillStyle = COLORS.activeCell;
+            context.fillStyle = themeColor(COLORS.activeCell);
             context.fillRect(x, y, 26 / 3, 11);
             context.globalAlpha = 1;
         });
@@ -93,11 +95,11 @@
         for (let row = 1; row < 4; row += 1) {
             line(context, 0, row * 11, 26, row * 11, COLORS.grid, 0.55);
         }
-        context.strokeStyle = COLORS.edge;
+        context.strokeStyle = themeColor(COLORS.edge);
         context.lineWidth = 0.9;
         context.strokeRect(0, 0, 26, 44);
         context.globalAlpha = activation * 0.65;
-        context.strokeStyle = COLORS.forest;
+        context.strokeStyle = themeColor(COLORS.forest);
         context.strokeRect(0, 0, 26, 44);
         context.restore();
     }
@@ -154,7 +156,7 @@
             context.beginPath();
             context.moveTo(174, 65);
             context.bezierCurveTo(191, 65, 198, y, 218, y);
-            context.strokeStyle = COLORS.line;
+            context.strokeStyle = themeColor(COLORS.line);
             context.lineWidth = 1;
             context.stroke();
         });

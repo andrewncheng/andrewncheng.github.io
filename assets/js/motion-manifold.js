@@ -12,6 +12,8 @@
 (function (root) {
     'use strict';
 
+    const themeColor = value => root && root.SiteTheme ? root.SiteTheme.color(value) : value;
+
     const RX = 2.05;
     const RY = 0.96;
     const CAMERA = 0.38;
@@ -235,11 +237,11 @@
             }
             context.globalAlpha = command.opacity;
             if (command.fill) {
-                context.fillStyle = command.fill;
+                context.fillStyle = themeColor(command.fill);
                 context.fill();
             }
             if (command.stroke) {
-                context.strokeStyle = command.stroke;
+                context.strokeStyle = themeColor(command.stroke);
                 context.lineWidth = command.lineWidth;
                 context.lineCap = 'round';
                 context.lineJoin = 'round';

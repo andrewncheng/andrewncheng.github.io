@@ -13,6 +13,8 @@
 (function (root) {
     'use strict';
 
+    const themeColor = value => root && root.SiteTheme ? root.SiteTheme.color(value) : value;
+
     const growth = root && root.ResearchMotion && root.ResearchMotion.growth ||
         (typeof module !== 'undefined' && module.exports ? require('./motion-growth.js') : null);
     const WIDTH = 170;
@@ -129,11 +131,11 @@
             context.setLineDash(command.dash || []);
             context.globalAlpha = command.opacity === undefined ? 1 : command.opacity;
             if (command.fill) {
-                context.fillStyle = command.fill;
+                context.fillStyle = themeColor(command.fill);
                 context.fill();
             }
             if (command.stroke) {
-                context.strokeStyle = command.stroke;
+                context.strokeStyle = themeColor(command.stroke);
                 context.lineWidth = command.width;
                 context.stroke();
             }

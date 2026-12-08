@@ -85,13 +85,13 @@
 
 .motion-growth-slider::-webkit-slider-runnable-track {
     height: 2px;
-    background: #b8c3b9;
+    background: var(--site-track);
     border-radius: 1px;
 }
 
 .motion-growth-slider::-moz-range-track {
     height: 2px;
-    background: #b8c3b9;
+    background: var(--site-track);
     border-radius: 1px;
 }
 

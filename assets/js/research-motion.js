@@ -221,6 +221,7 @@
         window.addEventListener("resize", () => paint());
     }
 
+    window.addEventListener("site-theme-change", () => { if (!document.hidden) paint(); });
     document.addEventListener("visibilitychange", sync);
     motionPreference.addEventListener("change", () => {
         motionOptIn = false;
