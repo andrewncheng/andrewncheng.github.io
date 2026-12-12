@@ -394,17 +394,6 @@ summary:focus-visible {
     width: 100%;
 }
 
-.portrait-contours {
-    position: absolute;
-    overflow: visible;
-    width: 96%;
-    left: -35%;
-    bottom: -9%;
-    color: var(--site-track);
-    opacity: 0.72;
-    pointer-events: none;
-}
-
 .intro-portrait img {
     position: relative;
     width: 100%;
@@ -570,14 +559,6 @@ summary:focus-visible {
     text-decoration: underline;
 }
 
-@media (max-width: 1160px) {
-    .portrait-contours {
-        width: 78%;
-        left: -23%;
-        bottom: -7%;
-    }
-}
-
 @media (max-width: 980px) {
     .about-section {
         grid-template-columns: minmax(0, 1fr) 24%;
@@ -617,17 +598,6 @@ summary:focus-visible {
 
     .about-details {
         margin-top: 38px;
-    }
-
-    .portrait-contours {
-        width: 88%;
-        left: max(-24%, -32px);
-        bottom: -8%;
-    }
-
-    .portrait-contours ellipse {
-        vector-effect: non-scaling-stroke;
-        stroke-width: 0.6;
     }
 }
 
