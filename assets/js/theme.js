@@ -1,14 +1,12 @@
-/* Apply the saved/system theme before styles paint, then wire the header control. */
+/* Start in day mode unless the visitor explicitly saved night mode. */
 (() => {
     "use strict";
 
     const root = document.documentElement;
-    const preference = window.matchMedia("(prefers-color-scheme: dark)");
     const storageKey = "andrew-cheng-theme";
-    let choice = null;
+    let dark = false;
     try {
-        const saved = localStorage.getItem(storageKey);
-        if (saved === "light" || saved === "dark") choice = saved;
+        dark = localStorage.getItem(storageKey) === "dark";
     } catch (_) { /* The toggle also works when browser storage is unavailable. */ }
 
     // Recolor only the small, authored header illustrations. Source paper figures
@@ -29,7 +27,6 @@
     };
 
     function apply() {
-        const dark = (choice || (preference.matches ? "dark" : "light")) === "dark";
         root.dataset.theme = dark ? "dark" : "light";
         const meta = document.querySelector('meta[name="theme-color"]');
         if (meta) meta.content = dark ? "#171d1b" : "#faf9f6";
@@ -49,16 +46,15 @@
     document.addEventListener("DOMContentLoaded", () => {
         const button = document.querySelector("[data-theme-toggle]");
         if (button) button.addEventListener("click", () => {
-            choice = root.dataset.theme === "dark" ? "light" : "dark";
-            try { localStorage.setItem(storageKey, choice); } catch (_) { /* Session-only fallback. */ }
+            dark = !dark;
+            try { localStorage.setItem(storageKey, dark ? "dark" : "light"); } catch (_) { /* Session-only fallback. */ }
             apply();
         });
         apply();
     });
-    preference.addEventListener("change", () => { if (!choice) apply(); });
     window.addEventListener("storage", event => {
         if (event.key !== storageKey && event.key !== null) return;
-        choice = event.newValue === "light" || event.newValue === "dark" ? event.newValue : null;
+        dark = event.newValue === "dark";
         apply();
     });
 })();

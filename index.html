@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Andrew Cheng is a PhD student in Computer Science at Harvard University, researching machine learning, optimization, and statistics.">
     <meta name="theme-color" content="#faf9f6">
-    <script src="assets/js/theme.js?v=night1"></script>
+    <script src="assets/js/theme.js?v=20261212"></script>
     <title>Andrew Cheng · Machine Learning &amp; Optimization</title>
     <link rel="canonical" href="https://andrewncheng.github.io/">
     <link rel="icon" href="images/favicon.svg?v=ac1" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/css/site.css?v=night1">
-    <link rel="stylesheet" href="assets/css/research.css?v=night1">
+    <link rel="stylesheet" href="assets/css/site.css?v=20261212">
+    <link rel="stylesheet" href="assets/css/research.css?v=20261212">
     <link rel="stylesheet" href="assets/css/rfm-figure.css?v=night1">
     <link rel="stylesheet" href="assets/css/research-motion.css?v=night1">
+    <script src="assets/js/navigation.js?v=20261212" defer></script>
     <script src="assets/js/research-figures.js?v=figure1" defer></script>
     <script src="assets/js/rfm-figure.js?v=features1" defer></script>
     <script src="assets/js/motion-manifold.js?v=night1" defer></script>
@@ -27,7 +28,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="site-shell header-inner">
-            <a class="site-name" href="#top">Andrew Cheng<span aria-hidden="true">.</span></a>
+            <a class="site-name" href="#top" aria-label="Andrew Cheng"><span class="full-name">Andrew Cheng</span><span class="monogram" aria-hidden="true">AC</span><span aria-hidden="true">.</span></a>
             <div class="header-actions">
                 <nav class="site-nav" aria-label="Main navigation">
                     <a href="#aboutme">About</a>
@@ -46,7 +47,7 @@
             <div class="intro-copy">
                 <p class="site-eyebrow intro-affiliation"><img src="images/affiliations/harvard-shield.png" alt="" width="192" height="192" decoding="async"><span>Computer Science · Harvard University</span></p>
                 <h1 id="intro-title">Andrew Cheng</h1>
-                <p class="intro-lead">I’m a PhD student at <a href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer">Harvard University</a>, advised by <a href="https://lu.seas.harvard.edu/" target="_blank" rel="noopener noreferrer">Yue Lu</a>.</p>
+                <p class="intro-lead">I’m a PhD student at <a href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer">Harvard University</a>, <span>advised by <a href="https://lu.seas.harvard.edu/" target="_blank" rel="noopener noreferrer">Yue Lu</a>.</span></p>
                 <p class="intro-summary">My research connects machine learning, optimization, and statistics. My recent work focuses on enabling fast decision-making for foundation models on unstructured data.</p>
                 <p class="intro-summary">My earlier work explored Riemannian optimization and high-dimensional learning dynamics. I also developed interpretable models with provable guarantees for large-scale tabular data, applying them to problems in national security and healthcare.</p>
                 <div class="intro-links">
@@ -56,6 +57,18 @@
                 </div>
             </div>
             <figure class="intro-portrait">
+                <svg class="portrait-contours" viewBox="0 0 320 216" fill="none" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-24 158 92)" stroke="currentColor">
+                        <ellipse cx="158" cy="92" rx="156" ry="104"/>
+                        <ellipse cx="158" cy="92" rx="144" ry="96"/>
+                        <ellipse cx="158" cy="92" rx="132" ry="88"/>
+                        <ellipse cx="158" cy="92" rx="120" ry="80" stroke="var(--site-accent)"/>
+                        <circle cx="38" cy="92" r="3.5" fill="var(--site-accent)" stroke="none"/>
+                        <ellipse cx="158" cy="92" rx="108" ry="72"/>
+                        <ellipse cx="158" cy="92" rx="96" ry="64"/>
+                        <ellipse cx="158" cy="92" rx="84" ry="56"/>
+                    </g>
+                </svg>
                 <img src="images/cafe.jpg" alt="Andrew Cheng seated at a café" width="1200" height="1600" decoding="async" fetchpriority="high">
             </figure>
             <div class="about-details">
@@ -180,10 +193,10 @@
                     <p class="paper-authors"><strong>Andrew Cheng*</strong>, Jonathan Geuter*, David Alvarez-Melis, Adityanarayanan Radhakrishnan <span class="paper-contribution">* Equal contribution</span></p>
                     <p class="paper-description">System One models (such as Jev) are emerging as an effective and efficient classifier built by fine-tuning language models. Unlike language models, these models do not output text prior to classification, and as a result, inference is orders of magnitude faster than that of language models. Despite these advantages, System One models still lack important capabilities present in language models such as the ability to retrieve evidence (references) relevant for evaluating their output. In this work, we introduce Jevidence, a method to provide evidence for System One model outputs with virtually no latency overhead.</p>
                     <div class="paper-links">
-                        <a class="paper-link" href="https://arxiv.org/abs/2611.36493" target="_blank" rel="noopener noreferrer" aria-label="Read Jevidence: Evidence for System One Model Decisions">Read paper</a>
-                        <a class="paper-link" href="https://github.com/andrewncheng/jevidence" target="_blank" rel="noopener noreferrer" aria-label="Code for Jevidence">Code</a>
-                        <a class="paper-link" href="https://huggingface.co/datasets/andrewcheng12/jevidence-data" target="_blank" rel="noopener noreferrer" aria-label="Jevidence datasets">Data</a>
-                        <a class="paper-link" href="https://huggingface.co/spaces/andrewcheng12/jevidence-viewer" target="_blank" rel="noopener noreferrer" aria-label="Explore Jevidence results">Explore examples</a>
+                        <a class="paper-link" href="https://arxiv.org/abs/2611.36493" target="_blank" rel="noopener noreferrer" aria-label="Read Jevidence: Evidence for System One Model Decisions">Read paper <span aria-hidden="true">↗</span></a>
+                        <a class="paper-link" href="https://github.com/andrewncheng/jevidence" target="_blank" rel="noopener noreferrer" aria-label="Code for Jevidence">Code <span aria-hidden="true">↗</span></a>
+                        <a class="paper-link" href="https://huggingface.co/datasets/andrewcheng12/jevidence-data" target="_blank" rel="noopener noreferrer" aria-label="Jevidence datasets">Data <span aria-hidden="true">↗</span></a>
+                        <a class="paper-link" href="https://huggingface.co/spaces/andrewcheng12/jevidence-viewer" target="_blank" rel="noopener noreferrer" aria-label="Explore Jevidence results">Explore examples <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
                 <figure class="paper-visual jevidence-figure" aria-label="Jevidence retrieval from the US intelligence estimate">
