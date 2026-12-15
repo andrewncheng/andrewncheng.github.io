@@ -3,15 +3,20 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Andrew Cheng · Pocket CV</title>
-    <meta name="description" content="Andrew Cheng’s illustrated CV. Explore a miniature research lab, four internship dolls and a trail from McGill to Harvard.">
+    <title>Andrew Cheng · Pocket Lab</title>
+    <meta name="description" content="Explore Andrew Cheng’s research through seven miniature playsets, interactive paper figures and a collection of internship dolls.">
     <meta name="theme-color" content="#faf9f6">
     <script src="assets/js/theme.js?v=20261212"></script>
     <link rel="icon" href="images/pocket/daisy.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/site.css?v=20261212b">
-    <link rel="stylesheet" href="assets/css/cv-switch.css">
-    <link rel="stylesheet" href="assets/css/pocket.css">
-    <script src="assets/js/cv-switch.js" defer></script>
+    <link rel="stylesheet" href="assets/css/pocket-switch.css">
+    <link rel="stylesheet" href="assets/css/research.css?v=20261212">
+    <link rel="stylesheet" href="assets/css/rfm-figure.css?v=features1">
+    <link rel="stylesheet" href="assets/css/research-motion.css?v=night1">
+    <link rel="stylesheet" href="assets/css/pocket.css?v=lab1">
+    <link rel="stylesheet" href="assets/css/playsets.css">
+    <script src="assets/js/navigation.js?v=20261215" defer></script>
+    <script src="assets/js/playsets.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -20,17 +25,10 @@
             <a class="site-name" href="./" aria-label="Andrew Cheng"><span class="full-name">Andrew Cheng</span><span class="monogram" aria-hidden="true">AC</span><span aria-hidden="true">.</span></a>
             <div class="header-actions">
                 <nav class="site-nav" aria-label="Main navigation">
-                    <a href="./#aboutme">About</a>
-                    <a href="./#research">Research</a>
+                    <a href="#aboutme">About</a>
+                    <a href="#research">Research</a>
+                    <a href="Research/andrewresume.pdf?v=20261204b" target="_blank" rel="noopener noreferrer">CV <span aria-hidden="true">↗</span></a>
                 </nav>
-                <details class="cv-menu">
-                    <summary aria-label="CV — choose the standard or Polly Pocket PDF"><span>CV<span class="versions"> versions</span></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>
-                    <div class="cv-choices">
-                        <p>Choose a CV</p>
-                        <a href="Research/andrewresume.pdf?v=20261204b" target="_blank" rel="noopener noreferrer">Standard CV <small>PDF ↗</small></a>
-                        <a class="fun-cv" href="Research/andrew-pocket-cv.pdf" target="_blank" rel="noopener noreferrer">Polly Pocket CV <small>PDF ↗</small></a>
-                    </div>
-                </details>
                 <a class="pocket-link" href="./" aria-label="Switch back to the standard website" title="Switch back to the standard website">
                     <span class="pocket-label">Classic view</span>
                 </a>
@@ -42,12 +40,13 @@
         </div>
     </header>
     <main id="main" class="pocket">
+        <div id="aboutme">
         <section class="sky" aria-labelledby="name">
             <div class="spread">
                 <div class="intro">
                     <h1 id="name">
                         <img src="images/pocket/andrew-cheng.webp" width="1024" height="554" alt="Andrew Cheng">
-                        <span>Pocket CV</span>
+                        <span>Pocket Lab</span>
                     </h1>
                     <p>I’m a <strong>Computer Science PhD student at Harvard</strong>, advised by <a href="https://lu.seas.harvard.edu/">Yue Lu</a>. I study how machines learn and make fast decisions.</p>
                 </div>
@@ -63,6 +62,7 @@
                     <a class="one" href="https://arxiv.org/abs/2610.17205"><span class="pin">1</span><span><strong>Decision lab</strong> · Inner Jev <i>↗</i><br>We taught language models to give probabilities in one pass, without generating text.</span></a>
                     <a class="two" href="https://arxiv.org/abs/2611.36493"><span class="pin">2</span><span><strong>Evidence library</strong> · Jevidence <i>↗</i><br>Jevidence finds passages that help you check a model’s decision.</span></a>
                     <a class="three" href="https://doi.org/10.1007/s12532-026-00325-2"><span class="pin">3</span><span><strong>Geometry studio</strong> · Optimization <i>↗</i><br>We built a Julia tool to check geodesic convexity on curved spaces.</span></a>
+                    <a class="to-shelf" href="#research">Explore all seven playsets ↓</a>
                 </section>
             </div>
             <svg class="wave" viewBox="0 0 1200 105" preserveAspectRatio="none" aria-hidden="true">
@@ -127,17 +127,58 @@
                 <article><h3>Harvard University</h3><b>PhD in Computer Science · In progress</b><p>Advised by Yue Lu<br>NSERC doctoral fellowship</p></article>
             </div>
         </section>
+        </div>
+        <section id="research" aria-labelledby="research-heading">
+            <div class="research-inner">
+                <h2 id="research-heading">Research playsets</h2>
+                <p class="shelf-note">Pick a toy to explore the paper behind it.</p>
+                <nav class="toy-shelf" aria-label="Research playsets">
+                    <a href="./#paper-inner-jev-title" data-set="inner-jev" data-hint="A single pass through the model turns a question into probabilities. Follow the arrows from the input to the decision head.">
+                        <span class="miniature" aria-hidden="true"></span>Decision lab
+                    </a>
+                    <a href="./#paper-jevidence-title" data-set="jevidence" data-hint="Open either answer to see the three passages Jevidence retrieved. Which passage would you use to check the decision?">
+                        <span class="miniature" aria-hidden="true"></span>Evidence library
+                    </a>
+                    <a href="./#paper-geodesic-title" data-set="geodesic" data-hint="Start at the leaves of the expression tree. Each step applies a rule that helps certify convexity along geodesics.">
+                        <span class="miniature" aria-hidden="true"></span>Geometry studio
+                    </a>
+                    <a href="./#paper-linear-rfm-title" data-set="linear-rfm" data-hint="Find the moose! Start at the random baseline, then try one and five updates. When does “deer” appear among its neighbors?">
+                        <span class="miniature" aria-hidden="true"></span>Feature factory
+                    </a>
+                    <a href="./#paper-structured-title" data-set="structured" data-hint="The nested rings stand for different constraints. In the plot, compare how each regularization strength changes the distance to the true covariance.">
+                        <span class="miniature" aria-hidden="true"></span>Matrix workshop
+                    </a>
+                    <a href="./#paper-minibatch-title" data-set="minibatch" data-hint="Pick a sample size and switch between momentum and Nesterov. How closely does the predicted curve track the training runs?">
+                        <span class="miniature" aria-hidden="true"></span>Mini-batch raceway
+                    </a>
+                    <a href="./#paper-momentum-title" data-set="momentum" data-hint="Choose a batch fraction to explore the heatmaps. Watch the axes and color scales as you switch settings. They change from panel to panel.">
+                        <span class="miniature" aria-hidden="true"></span>Momentum park
+                    </a>
+                </nav>
+                <div class="shelf-links">
+                    <a href="./#research" data-show-all>All papers</a>
+                    <a href="https://scholar.google.com/citations?user=csPvpukAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+                </div>
+                <p class="figure-announcement" role="status"></p>
+                <div id="paper-view" class="playsets"></div>
+                <a href="#research" class="return-to-shelf" hidden>Back to playsets ↑</a>
+                <section class="motion-lab" hidden aria-labelledby="motion-title">
+                    <h2 id="motion-title">Learning in motion</h2>
+                </section>
+            </div>
+        </section>
         <footer>
             <strong>Andrew Cheng</strong>
             <a href="mailto:andrewcheng@g.harvard.edu">andrewcheng@g.harvard.edu</a>
             <a href="https://andrewncheng.github.io/">andrewncheng.github.io</a>
-            <a class="download" href="Research/andrew-pocket-cv.pdf" download>Download Pocket CV ↓</a>
+            <a class="download" href="Research/andrewresume.pdf?v=20261204b" download>Download CV ↓</a>
         </footer>
         <aside id="decision" popover aria-labelledby="decision-title">
             <button popovertarget="decision" popovertargetaction="hide" aria-label="Close">×</button>
             <h2 id="decision-title">Decision lab</h2>
             <p>Imagine sorting 10,000 emails. For each one, all you need is the probability that it’s spam. Why wait for a model to write a reply?</p>
             <p>In <strong>Releasing the Inner Jev</strong>, we fine-tune language models to return probabilities in a single pass, skipping text generation.</p>
+            <a class="open-set" href="./#paper-inner-jev-title" data-open="inner-jev">Explore the figure ↓</a>
             <a href="https://arxiv.org/abs/2610.17205">Read the paper ↗</a>
         </aside>
         <aside id="evidence" popover aria-labelledby="evidence-title">
@@ -145,6 +186,7 @@
             <h2 id="evidence-title">Evidence library</h2>
             <p>You’ve got a yes or no. Now find the sentence in a long report that lets you check the answer.</p>
             <p><strong>Jevidence</strong> retrieves passages relevant to a fast classifier’s decision with very little extra time. You can then read the evidence yourself.</p>
+            <a class="open-set" href="./#paper-jevidence-title" data-open="jevidence">Explore the examples ↓</a>
             <a href="https://arxiv.org/abs/2611.36493">Read the paper ↗</a>
         </aside>
         <aside id="geometry" popover aria-labelledby="geometry-title">
@@ -152,6 +194,7 @@
             <h2 id="geometry-title">Geometry studio</h2>
             <p>On a curved surface, a shortest path between two points can bend. What happens when we check convexity along those paths?</p>
             <p>In <strong>Disciplined Geodesically Convex Programming</strong>, we give rules for checking geodesic convexity symbolically and implement them in Julia.</p>
+            <a class="open-set" href="./#paper-geodesic-title" data-open="geodesic">Explore the figure ↓</a>
             <a href="https://doi.org/10.1007/s12532-026-00325-2">Read the paper ↗</a>
         </aside>
     </main>

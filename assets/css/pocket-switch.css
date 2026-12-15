@@ -1,0 +1,62 @@
+.header-actions .pocket-link {
+    position: relative;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 30px;
+    font: 600 13px/1 var(--site-sans);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0 14px 0 10px;
+    background: #ffe5f3;
+    color: #97235e;
+}
+/* Header controls are already above the page's sticky scroll offset. */
+.site-header :is(a, button) { scroll-margin-top: -96px; }
+.header-actions { gap: 12px; }
+.header-actions .site-nav { margin-right: 14px; }
+.pocket-link::before {
+    content: "";
+    width: 22px;
+    height: 22px;
+    background: url("../../images/pocket/daisy.svg") center / contain no-repeat;
+}
+.header-actions .pocket-link:hover { background: #ffcbe5; color: #77174e; }
+[data-theme="dark"] .pocket-link { background: #513247; color: #ffdaeb; }
+[data-theme="dark"] .pocket-link:hover { background: #6d3a56; color: white; }
+.pocket-tip {
+    position: absolute;
+    pointer-events: none;
+    visibility: hidden;
+    top: calc(100% + 9px);
+    right: 0;
+    width: max-content;
+    padding: 13px 15px;
+    border: 1px solid var(--site-line);
+    color: var(--site-ink);
+    background: var(--site-surface);
+    border-radius: 13px;
+    box-shadow: 0 6px 24px #3d173214;
+}
+.pocket-link:is(:hover,:focus-visible) .pocket-tip { visibility: visible; }
+@media (max-width: 870px) {
+    .header-actions { gap: 8px; }
+    .header-actions .site-nav { margin-right: 6px; gap: 16px; }
+}
+@media (max-width: 735px) {
+    .header-actions .pocket-link { padding: 0; width: 40px; justify-content: center; }
+    .pocket-label { display: none; }
+}
+@media (max-width: 525px) {
+    .site-name .full-name { display: none; }
+    .site-name .monogram { display: inline; }
+    .header-inner { gap: 6px; }
+    .header-actions .site-nav { gap: 12px; margin-right: 2px; }
+}
+@media (max-width: 365px) {
+    .site-header .site-shell { width: calc(100% - 20px); }
+    .header-actions, .header-actions .site-nav { gap: 6px; }
+    .header-actions .site-nav a { font-size: 12px; }
+}
+@media print { .header-actions .pocket-link { display: none; } }
