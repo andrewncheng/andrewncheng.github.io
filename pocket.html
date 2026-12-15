@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="assets/css/rfm-figure.css?v=features1">
     <link rel="stylesheet" href="assets/css/research-motion.css?v=night1">
     <link rel="stylesheet" href="assets/css/pocket.css?v=lab1">
-    <link rel="stylesheet" href="assets/css/playsets.css?v=stories1">
+    <link rel="stylesheet" href="assets/css/playsets.css?v=stories2">
     <script src="assets/js/navigation.js?v=20261215" defer></script>
     <script src="assets/js/playsets.js?v=stories1" defer></script>
 </head>
@@ -59,9 +59,9 @@
                     <span class="hint">Pick a room! <svg width="52" height="39" viewBox="0 0 52 39" aria-hidden="true"><path d="M3 30Q38 47 44 4m-10 8 10-9 5 13"/></svg></span>
                 </figure>
                 <section class="rooms" aria-label="Selected research papers">
-                    <a class="one" href="https://arxiv.org/abs/2610.17205"><span class="pin">1</span><span><strong>Decision lab</strong> · Inner Jev <i>↗</i><br>A stack of pool party RSVPs, two keys and a laptop that can decide without typing a word.</span></a>
-                    <a class="two" href="https://arxiv.org/abs/2611.36493"><span class="pin">2</span><span><strong>Evidence library</strong> · Jevidence <i>↗</i><br>Grab the tiny magnifier and find the note that changed the party plans.</span></a>
-                    <a class="three" href="https://doi.org/10.1007/s12532-026-00325-2"><span class="pin">3</span><span><strong>Geometry studio</strong> · Optimization <i>↗</i><br>Two daisy stickers and a ribbon turn the marble run into a lesson in curved spaces.</span></a>
+                    <a class="one" href="https://arxiv.org/abs/2610.17205"><span class="pin">1</span><span><strong>Decision lab</strong> · Inner Jev <i>↗</i><br>Turn a language model’s scores for A, B and C into RSVP probabilities in one pass.</span></a>
+                    <a class="two" href="https://arxiv.org/abs/2611.36493"><span class="pin">2</span><span><strong>Evidence library</strong> · Jevidence <i>↗</i><br>Cover one note at a time. Can we predict how much the model’s confidence will drop?</span></a>
+                    <a class="three" href="https://doi.org/10.1007/s12532-026-00325-2"><span class="pin">3</span><span><strong>Geometry studio</strong> · Optimization <i>↗</i><br>One ribbon traces a geodesic. Our Julia tool can certify convexity along every such path.</span></a>
                     <a class="to-shelf" href="#research">Explore all seven playsets ↓</a>
                 </section>
             </div>
@@ -133,36 +133,57 @@
                 <h2 id="research-heading">Research playsets</h2>
                 <p class="shelf-note">Pick a toy to explore the paper behind it.</p>
                 <nav class="toy-shelf" aria-label="Research playsets">
-                    <a href="./#paper-inner-jev-title" data-set="inner-jev" data-hint="Follow the arrows across the little laptop. Where does the model turn a question into a set of probabilities?">
+                    <a href="./#paper-inner-jev-title" data-set="inner-jev" data-hint="Trace the tiny laptop’s wiring from the final hidden state to the decision head. Where do the scores become probabilities?">
                         <span class="miniature" aria-hidden="true"></span>Decision lab
                     </a>
-                    <a href="./#paper-jevidence-title" data-set="jevidence" data-hint="Grab the purple magnifier and open either answer. Which of the three passages would you use to check it?">
+                    <a href="./#paper-jevidence-title" data-set="jevidence" data-hint="One word changes between the two questions. Open both sets of bookmarks and compare the top-ranked passages. Which words in the report let you check each answer?">
                         <span class="miniature" aria-hidden="true"></span>Evidence library
                     </a>
-                    <a href="./#paper-geodesic-title" data-set="geodesic" data-hint="Build from the bottom up. Follow the branches of the expression tree and see which rules snap together.">
+                    <a href="./#paper-geodesic-title" data-set="geodesic" data-hint="Find the two branches under ADD. What do the labels GLinear and GConvex tell you about the sum?">
                         <span class="miniature" aria-hidden="true"></span>Geometry studio
                     </a>
-                    <a href="./#paper-linear-rfm-title" data-set="linear-rfm" data-hint="Try the three settings on the word sorter. Which words share a box with “moose” after the first update?">
+                    <a href="./#paper-linear-rfm-title" data-set="linear-rfm" data-hint="Switch from t = 1 to t = 5 to see which animals join “moose.” The error plot compares each run with a reference trained on a billion examples.">
                         <span class="miniature" aria-hidden="true"></span>Feature factory
                     </a>
-                    <a href="./#paper-structured-title" data-set="structured" data-hint="Open the heart compact and compare the curves. Which setting gets closest to the true covariance?">
+                    <a href="./#paper-structured-title" data-set="structured" data-hint="Compare the blue (β = 0) and red (β = 10) curves. Which settles first? Which finishes closer to the true covariance?">
                         <span class="miniature" aria-hidden="true"></span>Matrix workshop
                     </a>
-                    <a href="./#paper-minibatch-title" data-set="minibatch" data-hint="Pick a sample size and swap drivers. How closely do momentum and Nesterov follow their predicted curves?">
+                    <a href="./#paper-minibatch-title" data-set="minibatch" data-hint="Keep the driver fixed and switch from n = 64 to n = 4096. What happens to the width of the 90% band around the red prediction?">
                         <span class="miniature" aria-hidden="true"></span>Mini-batch raceway
                     </a>
-                    <a href="./#paper-momentum-title" data-set="momentum" data-hint="Take the half-pipe for a spin. Change the batch fraction and check the axes and color scale before comparing heatmaps.">
+                    <a href="./#paper-momentum-title" data-set="momentum" data-hint="Pick a batch fraction. Read momentum across the heatmap and learning rate up the side. Where is the convergence factor lowest? Check each panel’s color scale.">
                         <span class="miniature" aria-hidden="true"></span>Momentum park
                     </a>
                 </nav>
                 <template id="pocket-stories">
-                    <p data-story="inner-jev"><strong>Does “I’ll try!” get a yes sticker?</strong> The pool party starts at four, and the tiny laptop has a stack of RSVPs to sort. Jev can give each answer a probability in one pass through a language model. It doesn’t have to type a single word, which leaves plenty of time to blow up the floaties.</p>
-                    <p data-story="jevidence"><strong>The pool party moved to the library!</strong> The invitation still says “pool,” but there’s a rainy-day note tucked inside. If a model picks the library, that’s the slip of paper you’d want to see. Jevidence works like a set of tiny bookmarks, finding passages that help you check a decision with almost no extra wait.</p>
-                    <p data-story="geodesic"><strong>The shortest ribbon can still bend.</strong> Stick two daisies on a curved playset and lay a ribbon along the shortest path between them. That path is a geodesic. Does a function stay convex along every such path? Our Julia tool can certify that by snapping simple rules together like pieces of a marble run.</p>
-                    <p data-story="linear-rfm"><strong>Who packed a moose with a spreadsheet?</strong> The first box on the conveyor belt pairs “moose” with words picked at random. Five updates later, its neighbors include “deer” and “wolves.” We worked out how a linear model learns which features matter and how much data it takes to retrace that learning process reliably.</p>
-                    <p data-story="structured"><strong>Which oval belongs in the heart compact?</strong> Picture each ring as a guess about how two measurements vary together. We built penalties that let a new covariance estimate stay close to an old one, like tracing around a favorite ring. But if the old ring is the wrong shape, tracing it more carefully can make your guess worse.</p>
-                    <p data-story="minibatch"><strong>On your marks, get set, train!</strong> Give each car a handful of training examples at every pit stop. Shuffle the examples and even the same car can take a different route. For three learning algorithms, we found an equation that predicts the shape of the training loss curve on high-dimensional least-squares problems.</p>
-                    <p data-story="momentum"><strong>How far can one push take you?</strong> Our tiny skater carries speed from one side of the half-pipe to the other. Momentum lets a learning algorithm carry part of its last move into the next one. For high-dimensional least squares, we worked out when mini-batch momentum can match the accelerated convergence rate of training on the full dataset.</p>
+                    <div data-story="inner-jev">
+                        <p><strong>Which sticker goes on “I’ll try”?</strong> The pool party RSVP kit has three stickers marked A (yes), B (no) and C (maybe). An open language model already scores each letter as a possible next token. We apply softmax over just those three scores, or logits, to get a probability for each sticker in one pass without generating a reply.</p>
+                        <p>How much does fine-tuning help? On OpenDecisions, our benchmark for accuracy and calibration, LoRA fine-tuning raised Gemma 4 31B’s Capability score from 79.6 to 89.0. Jev scored 80.1 on the same scale.</p>
+                    </div>
+                    <div data-story="jevidence">
+                        <p><strong>Cover the rain note with your thumb.</strong> The invitation says “pool,” but a note moves the party to the library. If the model picks “library,” how much does its probability for that answer drop when you hide the note? We measure that change one passage at a time to create leave-one-out training targets.</p>
+                        <p>Jevidence trains a linear probe to predict those changes from attention features. On a new document, it can bookmark relevant passages in the same forward pass as the decision. In our tests, that added 2–7% to inference latency.</p>
+                    </div>
+                    <div data-story="geodesic">
+                        <p><strong>How do you check every ribbon on the hillside?</strong> Connect two daisies with the shortest ribbon that hugs the surface. Slide a bead along that geodesic at constant speed and plot its cost. Geodesic convexity means the graph stays on or below the line joining the endpoint costs, for every pair of daisies.</p>
+                        <p>Our Julia package, SymbolicAnalysis.jl, can certify this on Hadamard manifolds by checking how the pieces of a formula snap together. In the expression tree, adding a geodesically linear term to a geodesically convex one preserves geodesic convexity.</p>
+                    </div>
+                    <div data-story="linear-rfm">
+                        <p><strong>Who packed a moose with a spreadsheet?</strong> The display starts with random words. Our sorter is a linear recursive feature machine with two stations. The first fits a ridge regression. The second uses the predictor’s gradients to reweight feature directions for the next round. After five updates on OpenWebText, “deer” is a neighbor of “moose” by cosine similarity.</p>
+                        <p>Do errors pile up when the sorter reuses the same examples? In our low-rank regression model with isotropic sub-Gaussian inputs, the feature matrix tracks its infinite-data counterpart across <em>all</em> iterations. For sufficiently many samples <i>n</i> in dimension <i>d</i>, the operator-norm error is <span class="rate">O(√(d/n))</span> at fixed high confidence.</p>
+                    </div>
+                    <div data-story="structured">
+                        <p><strong>Two oval rings, one heart compact.</strong> In two dimensions, a covariance matrix sets the shape and tilt of an ellipse. One ring represents the sample covariance. The other represents an outside estimate. At β = 0, the fitted ring matches the sample. Turn up β and the penalty pulls it toward the outside estimate, even if that estimate is off target.</p>
+                        <p>We build penalties from symmetric gauge functions to encode constraints on positive definite matrices. By choosing penalties that preserve geodesic convexity, we can use unconstrained solvers on the matrix manifold.</p>
+                    </div>
+                    <div data-story="minibatch">
+                        <p><strong>On your marks, get set, train!</strong> The three cars run SGD, SGD with momentum and stochastic Nesterov. Each lap is one update. The pit crew draws a random mini-batch and the dashboard shows training loss. Run the same car twice and the readings can differ. Can we still predict the race?</p>
+                        <p>For ridge regression, we derived a deterministic Volterra equation that uses earlier losses to predict later ones. Under our high-dimensional assumptions, each algorithm’s random loss curve concentrates around its prediction over any fixed number of laps.</p>
+                    </div>
+                    <div data-story="momentum">
+                        <p><strong>How many examples does one push need?</strong> Our skater rides the half-pipe using SGD with momentum. The momentum coefficient sets how much of the last move carries over. The batch size sets how many examples we average over to estimate the gradient for the next push. The learning rate scales that push.</p>
+                        <p>In high-dimensional least squares, the data spectrum tells us when bigger batches stop speeding up convergence. The implicit conditioning ratio gives the scale of that critical batch fraction. Above it, well-tuned momentum matches the accelerated full-batch convergence rate up to constant factors.</p>
+                    </div>
                 </template>
                 <div class="shelf-links">
                     <a href="./#research" data-show-all>All papers</a>
@@ -185,24 +206,24 @@
         <aside id="decision" popover aria-labelledby="decision-title">
             <button popovertarget="decision" popovertargetaction="hide" aria-label="Close">×</button>
             <h2 id="decision-title">Decision lab</h2>
-            <p>“Count me in!” is easy. But do you pack an extra beach towel for someone who says “I’ll try”?</p>
-            <p>The little laptop has a green check and a pink cross. In <strong>Releasing the Inner Jev</strong>, we taught language models to put a probability on each choice in one pass.</p>
+            <p>“I’ll try” is a tricky RSVP. Give the laptop three stickers marked A, B and C for yes, no and maybe. How should it split its confidence between them?</p>
+            <p>In <strong>Releasing the Inner Jev</strong>, we take an open language model’s next-token scores for the three letters and apply softmax over those scores. That gives all three probabilities in one pass, even before fine-tuning.</p>
             <a class="open-set" href="./#paper-inner-jev-title" data-open="inner-jev">Explore the figure ↓</a>
             <a href="https://arxiv.org/abs/2610.17205">Read the paper ↗</a>
         </aside>
         <aside id="evidence" popover aria-labelledby="evidence-title">
             <button popovertarget="evidence" popovertargetaction="hide" aria-label="Close">×</button>
             <h2 id="evidence-title">Evidence library</h2>
-            <p>The pool is empty, the library is full of beach towels, and someone forgot to update the invitation. Time to check the fine print!</p>
-            <p><strong>Jevidence</strong> slips a bookmark beside passages that could help you check a model’s answer. You get to decide whether the evidence holds up.</p>
+            <p>The party invitation says “pool.” A second note says “Rain today! Meet in the library.” If you cover that note, how far does the model’s probability for “library” fall?</p>
+            <p>We use these leave-one-out changes to train <strong>Jevidence</strong>. Its linear probe reads attention features and ranks passages in a single pass. Think of the bookmarks as places to check the answer, even when the model gets it wrong.</p>
             <a class="open-set" href="./#paper-jevidence-title" data-open="jevidence">Explore the examples ↓</a>
             <a href="https://arxiv.org/abs/2611.36493">Read the paper ↗</a>
         </aside>
         <aside id="geometry" popover aria-labelledby="geometry-title">
             <button popovertarget="geometry" popovertargetaction="hide" aria-label="Close">×</button>
             <h2 id="geometry-title">Geometry studio</h2>
-            <p>You have two daisy stickers, a spool of ribbon and one very curvy hillside. How little ribbon can you use to connect the daisies without lifting it off the hill?</p>
-            <p>That shortest route is a <strong>geodesic</strong>. Our Julia tool checks whether a function is convex along geodesics by fitting together rules for its parts.</p>
+            <p>Lay a ribbon along the shortest path between two daisy stickers. Slide a bead halfway along it. Is the cost at the midpoint at most the average of the two endpoint costs?</p>
+            <p>That’s one test of <strong>geodesic convexity</strong>. A quarter of the way along, compare the cost with a weighted average, ¾ of the starting cost plus ¼ of the final cost. Our Julia tool can certify the inequality for all fractions and all endpoint pairs at once.</p>
             <a class="open-set" href="./#paper-geodesic-title" data-open="geodesic">Explore the figure ↓</a>
             <a href="https://doi.org/10.1007/s12532-026-00325-2">Read the paper ↗</a>
         </aside>

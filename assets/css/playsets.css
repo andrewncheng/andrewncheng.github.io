@@ -172,6 +172,8 @@
     line-height: 1.58;
     text-wrap: pretty;
 }
+.pocket #research [data-story] p + p { margin-top: .65em; }
+.pocket #research [data-story] .rate { white-space: nowrap; }
 .pocket #research [data-story] strong {
     color: var(--accent);
     font-weight: 950;
