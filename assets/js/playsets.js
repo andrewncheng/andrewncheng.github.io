@@ -6,6 +6,7 @@
     const stage = research.querySelector(".playsets");
     const all = research.querySelector("[data-show-all]");
     const toys = [...research.querySelectorAll("[data-set]")];
+    const stories = document.querySelector("#pocket-stories").content;
     const source = document.createElement("template");
 
     try {
@@ -26,6 +27,18 @@
         if (!paper) continue;
 
         const key = toy.dataset.set;
+        // Keep the original summary available, including the mini-batch math note.
+        const story = stories.querySelector('[data-story="' + key + '"]');
+        const description = paper.querySelector(".paper-description");
+        if (story && description) {
+            const notes = paper.querySelector(".paper-details") || document.createElement("details");
+            notes.className = "paper-details lab-notes";
+            const label = notes.querySelector("summary") || document.createElement("summary");
+            label.textContent = "Lab notes";
+            description.before(story, notes);
+            notes.prepend(label, description);
+        }
+
         const guide = document.createElement("div");
         guide.className = "play-guide";
         guide.dataset.set = key;
@@ -48,7 +61,7 @@
 
     // Render the two inline expressions in the technical note without loading
     // the full math renderer for a single sentence.
-    const note = sets.get("minibatch")?.querySelector(".paper-details p");
+    const note = sets.get("minibatch")?.querySelector(".paper-details p:not(.paper-description)");
     if (note) note.textContent = note.textContent
         .replace("\\( \\mathcal{R}: \\mathbb{R}^d \\to \\mathbb{R} \\)", "ℛ: ℝᵈ → ℝ")
         .replace("\\( \\ell_2 \\)", "ℓ₂");

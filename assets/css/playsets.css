@@ -166,6 +166,23 @@
     letter-spacing: -.02em;
 }
 .pocket #research .paper-authors { font-size: 14px; }
+.pocket #research [data-story] {
+    max-width: 74ch;
+    font-size: clamp(16px, 1.4vw, 18px);
+    line-height: 1.58;
+    text-wrap: pretty;
+}
+.pocket #research [data-story] strong {
+    color: var(--accent);
+    font-weight: 950;
+}
+.pocket #research .lab-notes summary {
+    color: var(--accent);
+    font-weight: 850;
+    font-size: 15px;
+    padding-block: 8px;
+}
+.pocket #research .lab-notes p + p { margin-top: 10px; }
 .pocket #research .paper-links { gap: 9px; }
 .pocket #research .paper-link {
     background: var(--site-inset);
@@ -182,7 +199,7 @@
     font-size: 13px;
     font-weight: 800;
 }
-.pocket #research :is(.figure-expand,.figure-source,.figure-control-label,.paper-details summary,.paper-visual figcaption p) {
+.pocket #research :is(.figure-expand,.figure-source,.figure-control-label,.paper-visual figcaption p) {
     font-size: 13px;
 }
 .pocket #research .return-to-shelf {
