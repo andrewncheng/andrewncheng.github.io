@@ -255,3 +255,9 @@ Original SVGs and source hashes/crop coordinates are recorded in images/research
 
 ### Revision — 2026-12-12
 - Restored the original Jevidence text panels with expandable ranked excerpts and removed the portrait decoration. The local preview retains the day default and responsive layout. Chrome showed both text previews and both disclosures. The seven theme checks and the source checks passed. The public site remains at c604604.
+
+## Pocket CV — 2026-12-15
+- Added the optional illustrated page and a shared CV menu to both views. The standard PDF remains unchanged. The home page still opens in the standard view and honors an explicit night preference.
+- The three room numbers pair each research summary with a miniature on the house. The four internship figurines use the existing affiliation marks. The summer 2027 role remains explicitly incoming. The source for the résumé is the current standard PDF plus the home page's publication and experience sections.
+- Pocket artwork was generated for this page. Nunito and Lilita One are served locally with their OFL licenses. The one-page letter PDF comes from the print styles in assets/css/pocket.css. To refresh it, print pocket.html in Chrome with background graphics enabled, no headers or footers and zero margins. Check the page count, all links and the output at reading size.
+- Reviewed three layouts with Chrome, including night and mobile views. Checked both headers at 32 widths from 320 to 1600 pixels, menu keyboard selection and dismissal, switching views, persisted night mode, both PDFs, the room controls, HTML identifiers and references, and all ten links in the new PDF. Seven existing theme tests passed. Local review scripts are review.cjs and verify.cjs under /private/tmp/andrew-pocket-cv.
