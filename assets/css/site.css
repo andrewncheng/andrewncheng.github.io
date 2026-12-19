@@ -521,6 +521,22 @@ summary:focus-visible {
     width: 120px;
 }
 
+.blog-section {
+    padding-block: clamp(40px, 5vw, 72px);
+    border-top: 1px solid var(--site-line);
+}
+
+.blog-section h2 {
+    color: var(--site-ink);
+    font: 400 clamp(40px, 5vw, 58px)/1.08 var(--site-serif);
+    letter-spacing: -0.045em;
+}
+
+.blog-section p {
+    margin-top: 16px;
+    color: var(--site-muted);
+}
+
 .site-footer {
     display: flex;
     flex-wrap: wrap;

@@ -281,12 +281,14 @@
     font-weight: 900;
 }
 .lineup article p:last-child, .degrees p { text-wrap: pretty; font-size: .96em; }
-.school {
+.school, .pocket #blog {
     background: var(--lilac);
     padding-block: 32px 40px;
     border-top: 4px solid var(--edge);
 }
 .school h2 { font-size: 2.1em; }
+.pocket #blog { text-align: center; }
+.pocket #blog p { margin-top: 12px; }
 .degrees { grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 22px; }
 .degrees h3 { font-size: 1.35em; }
 .degrees { position: relative; }

@@ -104,12 +104,13 @@
         }
     }
     select("linear-rfm");
-    // A direct link can arrive before the papers give the shelf its full height.
+    // Loading the papers shifts the shelf and the blog below it.
     const initialHash = location.hash;
     document.fonts.ready.then(() => {
         if (location.hash !== initialHash) return;
-        if (initialHash === "#research") research.scrollIntoView({ behavior: "instant" });
-        else sync();
+        if (initialHash === "#research" || initialHash === "#blog") {
+            document.querySelector(initialHash).scrollIntoView({ behavior: "instant" });
+        } else sync();
     });
     window.addEventListener("hashchange", sync);
 
