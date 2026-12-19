@@ -121,11 +121,13 @@
         lab.append(motion);
         lab.hidden = false;
     }
+    // Spectrum and Volterra read the shared clock as soon as their modules load.
+    const growth = import("./motion-growth.js?v=motion6");
     await Promise.all([
         import("./research-figures.js?v=figure1"), import("./rfm-figure.js?v=features1"),
-        import("./motion-growth.js?v=motion6"), import("./motion-manifold.js?v=night1"),
-        import("./motion-decisions.js?v=night1"), import("./motion-spectrum.js?v=night1"),
-        import("./motion-volterra.js?v=night1")
+        import("./motion-manifold.js?v=night1"), import("./motion-decisions.js?v=night1"),
+        growth.then(() => import("./motion-spectrum.js?v=night1")),
+        growth.then(() => import("./motion-volterra.js?v=night1"))
     ]);
     if (motion) await import("./research-motion.js?v=night1");
 })();
